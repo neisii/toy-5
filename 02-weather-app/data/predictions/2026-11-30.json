@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29",
+  "collected_at": "2026-11-29T04:14:12.942Z",
+  "target_date": "2026-11-30",
+  "city": "서울",
+  "predictions": {
+    "openweather": {
+      "temp_max": 12.53,
+      "temp_min": 8.05,
+      "temp_day": 11.9225,
+      "temp_night": 9.5925,
+      "condition_main": "Rain",
+      "condition_description": "light rain",
+      "condition_description_ko": "약한 비",
+      "condition_icon": "10n",
+      "humidity": 82,
+      "wind_speed": 3.7299999999999995,
+      "precipitation_probability": 96,
+      "predicted_at": "2026-11-29T04:14:13.075Z"
+    },
+    "weatherapi": {
+      "temp_max": 14.4,
+      "temp_min": 3.9,
+      "temp_day": 9.3,
+      "temp_night": 9.3,
+      "condition_main": "Patchy rain nearby",
+      "condition_description": "Patchy rain nearby",
+      "condition_description_ko": "Patchy rain nearby",
+      "condition_icon": "10d",
+      "humidity": 78,
+      "wind_speed": 5.611111111111111,
+      "precipitation_probability": 40,
+      "predicted_at": "2026-11-29T04:14:13.566Z"
+    },
+    "openmeteo": {
+      "error": "Failed to get forecast: Open-Meteo 에러: read ETIMEDOUT",
+      "collected_at": "2026-11-29T04:14:12.942Z"
+    }
+  }
+}
