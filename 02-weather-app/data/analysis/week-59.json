@@ -1,0 +1,73 @@
+{
+  "week": 59,
+  "analysis_time": "2026-11-30T09:34:00.737Z",
+  "period": {
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "days": 7
+  },
+  "data_quality": {
+    "predictions_found": 7,
+    "observations_found": 7,
+    "complete_days": 7
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "provider": "openweather",
+      "sample_size": 7,
+      "avg_overall_score": 74,
+      "avg_temp_error": 2.2,
+      "avg_humidity_error": 10,
+      "avg_wind_error": 1,
+      "condition_match_rate": 57.1
+    },
+    {
+      "rank": 2,
+      "provider": "weatherapi",
+      "sample_size": 7,
+      "avg_overall_score": 72.7,
+      "avg_temp_error": 2.5,
+      "avg_humidity_error": 6.6,
+      "avg_wind_error": 1.7,
+      "condition_match_rate": 57.1
+    },
+    {
+      "rank": 3,
+      "provider": "openmeteo",
+      "sample_size": 3,
+      "avg_overall_score": 43.9,
+      "avg_temp_error": 2.4,
+      "avg_humidity_error": 73,
+      "avg_wind_error": 1,
+      "condition_match_rate": 0
+    }
+  ],
+  "detailed_stats": {
+    "openweather": {
+      "sample_size": 7,
+      "avg_overall_score": 74,
+      "avg_temp_error": 2.2,
+      "avg_humidity_error": 10,
+      "avg_wind_error": 1,
+      "condition_match_rate": 57.1
+    },
+    "weatherapi": {
+      "sample_size": 7,
+      "avg_overall_score": 72.7,
+      "avg_temp_error": 2.5,
+      "avg_humidity_error": 6.6,
+      "avg_wind_error": 1.7,
+      "condition_match_rate": 57.1
+    },
+    "openmeteo": {
+      "sample_size": 3,
+      "avg_overall_score": 43.9,
+      "avg_temp_error": 2.4,
+      "avg_humidity_error": 73,
+      "avg_wind_error": 1,
+      "condition_match_rate": 0
+    }
+  },
+  "ai_insights": null
+}
