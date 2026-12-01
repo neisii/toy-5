@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-01",
+  "collected_at": "2026-12-01T16:31:36.557Z",
+  "city": "서울",
+  "observations": {
+    "openweather": {
+      "temp": -0.24,
+      "feels_like": -0.24,
+      "temp_min": -0.24,
+      "temp_max": -0.24,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "condition_description_ko": "맑음",
+      "condition_icon": "01n",
+      "humidity": 93,
+      "pressure": 1030,
+      "wind_speed": 0.51,
+      "wind_direction": 100,
+      "cloudiness": 0,
+      "visibility": 10000,
+      "uv_index": 0,
+      "observed_at": "2026-12-01T16:28:07.000Z",
+      "location": {
+        "name": "Seoul",
+        "name_ko": "서울",
+        "country": "KR",
+        "lat": 37.5683,
+        "lon": 126.9778
+      }
+    },
+    "weatherapi": {
+      "temp": 4.1,
+      "feels_like": 0.8,
+      "temp_min": 4.1,
+      "temp_max": 4.1,
+      "condition_main": "Cloudy",
+      "condition_description": "Cloudy",
+      "condition_description_ko": "Cloudy",
+      "condition_icon": "03n",
+      "humidity": 56,
+      "pressure": 1030,
+      "wind_speed": 1.1111111111111112,
+      "wind_direction": 35,
+      "cloudiness": 76,
+      "visibility": 10000,
+      "uv_index": 0,
+      "observed_at": "2026-12-01T16:15:00.000Z",
+      "location": {
+        "name": "서울",
+        "country": "South Korea",
+        "lat": 37.5664,
+        "lon": 126.9997
+      }
+    },
+    "openmeteo": {
+      "error": "Failed to get weather: Open-Meteo 에러: read ETIMEDOUT",
+      "observed_at": "2026-12-01T16:31:36.557Z"
+    }
+  }
+}
