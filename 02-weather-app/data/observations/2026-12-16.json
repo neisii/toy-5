@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-16",
+  "collected_at": "2026-12-16T11:53:40.511Z",
+  "city": "서울",
+  "observations": {
+    "openweather": {
+      "temp": 5.76,
+      "feels_like": 4.76,
+      "temp_min": 5.76,
+      "temp_max": 5.76,
+      "condition_main": "Rain",
+      "condition_description": "light rain",
+      "condition_description_ko": "약한 비",
+      "condition_icon": "10n",
+      "humidity": 100,
+      "pressure": 1022,
+      "wind_speed": 1.54,
+      "wind_direction": 40,
+      "cloudiness": 100,
+      "visibility": 9000,
+      "uv_index": 0,
+      "observed_at": "2026-12-16T11:53:40.000Z",
+      "location": {
+        "name": "Seoul",
+        "name_ko": "서울",
+        "country": "KR",
+        "lat": 37.5683,
+        "lon": 126.9778
+      }
+    },
+    "weatherapi": {
+      "temp": 4.8,
+      "feels_like": 2.6,
+      "temp_min": 4.8,
+      "temp_max": 4.8,
+      "condition_main": "Light rain",
+      "condition_description": "Light rain",
+      "condition_description_ko": "Light rain",
+      "condition_icon": "10n",
+      "humidity": 94,
+      "pressure": 1022,
+      "wind_speed": 1.3055555555555556,
+      "wind_direction": 83,
+      "cloudiness": 100,
+      "visibility": 9000,
+      "uv_index": 0,
+      "observed_at": "2026-12-16T11:45:00.000Z",
+      "location": {
+        "name": "서울",
+        "country": "South Korea",
+        "lat": 37.5664,
+        "lon": 126.9997
+      }
+    },
+    "openmeteo": {
+      "temp": 4,
+      "feels_like": 1.9,
+      "temp_min": 4,
+      "temp_max": 4,
+      "condition_main": "이슬비",
+      "condition_description": "이슬비",
+      "condition_description_ko": "이슬비",
+      "condition_icon": "01n",
+      "humidity": 96,
+      "pressure": 1013,
+      "wind_speed": 1.1944444444444444,
+      "wind_direction": 0,
+      "cloudiness": 0,
+      "visibility": 10000,
+      "uv_index": 0,
+      "observed_at": "2026-12-16T20:45:00.000Z",
+      "location": {
+        "name": "서울",
+        "country": "KR",
+        "lat": 37.55,
+        "lon": 127
+      }
+    }
+  }
+}
