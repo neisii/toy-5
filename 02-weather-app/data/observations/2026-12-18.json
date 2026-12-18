@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-18",
+  "collected_at": "2026-12-18T05:48:33.060Z",
+  "city": "서울",
+  "observations": {
+    "openweather": {
+      "temp": 0.76,
+      "feels_like": -3.75,
+      "temp_min": 0.76,
+      "temp_max": 0.76,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "condition_description_ko": "맑음",
+      "condition_icon": "01d",
+      "humidity": 51,
+      "pressure": 1030,
+      "wind_speed": 4.63,
+      "wind_direction": 340,
+      "cloudiness": 0,
+      "visibility": 10000,
+      "uv_index": 0,
+      "observed_at": "2026-12-18T05:45:29.000Z",
+      "location": {
+        "name": "Seoul",
+        "name_ko": "서울",
+        "country": "KR",
+        "lat": 37.5683,
+        "lon": 126.9778
+      }
+    },
+    "weatherapi": {
+      "temp": 1.4,
+      "feels_like": -2.5,
+      "temp_min": 1.4,
+      "temp_max": 1.4,
+      "condition_main": "Overcast",
+      "condition_description": "Overcast",
+      "condition_description_ko": "Overcast",
+      "condition_icon": "04d",
+      "humidity": 41,
+      "pressure": 1030,
+      "wind_speed": 3.8055555555555554,
+      "wind_direction": 312,
+      "cloudiness": 97,
+      "visibility": 10000,
+      "uv_index": 1.4,
+      "observed_at": "2026-12-18T05:30:00.000Z",
+      "location": {
+        "name": "서울",
+        "country": "South Korea",
+        "lat": 37.5664,
+        "lon": 126.9997
+      }
+    },
+    "openmeteo": {
+      "temp": 2.2,
+      "feels_like": -2.5,
+      "temp_min": 2.2,
+      "temp_max": 2.2,
+      "condition_main": "대체로 맑음",
+      "condition_description": "대체로 맑음",
+      "condition_description_ko": "대체로 맑음",
+      "condition_icon": "01n",
+      "humidity": 30,
+      "pressure": 1013,
+      "wind_speed": 2.1944444444444446,
+      "wind_direction": 0,
+      "cloudiness": 0,
+      "visibility": 10000,
+      "uv_index": 0,
+      "observed_at": "2026-12-18T14:45:00.000Z",
+      "location": {
+        "name": "서울",
+        "country": "KR",
+        "lat": 37.55,
+        "lon": 127
+      }
+    }
+  }
+}
