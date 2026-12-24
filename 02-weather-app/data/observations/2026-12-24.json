@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-24",
+  "collected_at": "2026-12-24T06:36:44.012Z",
+  "city": "서울",
+  "observations": {
+    "openweather": {
+      "temp": 5.76,
+      "feels_like": 4.19,
+      "temp_min": 5.76,
+      "temp_max": 5.76,
+      "condition_main": "Haze",
+      "condition_description": "haze",
+      "condition_description_ko": "실안개",
+      "condition_icon": "50d",
+      "humidity": 49,
+      "pressure": 1026,
+      "wind_speed": 2.06,
+      "wind_direction": 340,
+      "cloudiness": 40,
+      "visibility": 7000,
+      "uv_index": 0,
+      "observed_at": "2026-12-24T06:36:44.000Z",
+      "location": {
+        "name": "Seoul",
+        "name_ko": "서울",
+        "country": "KR",
+        "lat": 37.5683,
+        "lon": 126.9778
+      }
+    },
+    "weatherapi": {
+      "temp": 4.8,
+      "feels_like": 1.6,
+      "temp_min": 4.8,
+      "temp_max": 4.8,
+      "condition_main": "Overcast",
+      "condition_description": "Overcast",
+      "condition_description_ko": "Overcast",
+      "condition_icon": "04d",
+      "humidity": 46,
+      "pressure": 1026,
+      "wind_speed": 1,
+      "wind_direction": 11,
+      "cloudiness": 95,
+      "visibility": 10000,
+      "uv_index": 0.7,
+      "observed_at": "2026-12-24T06:30:00.000Z",
+      "location": {
+        "name": "서울",
+        "country": "South Korea",
+        "lat": 37.5664,
+        "lon": 126.9997
+      }
+    },
+    "openmeteo": {
+      "temp": 4.8,
+      "feels_like": 1.8,
+      "temp_min": 4.8,
+      "temp_max": 4.8,
+      "condition_main": "대체로 맑음",
+      "condition_description": "대체로 맑음",
+      "condition_description_ko": "대체로 맑음",
+      "condition_icon": "01n",
+      "humidity": 44,
+      "pressure": 1013,
+      "wind_speed": 0.22222222222222224,
+      "wind_direction": 0,
+      "cloudiness": 0,
+      "visibility": 10000,
+      "uv_index": 0,
+      "observed_at": "2026-12-24T15:30:00.000Z",
+      "location": {
+        "name": "서울",
+        "country": "KR",
+        "lat": 37.55,
+        "lon": 127
+      }
+    }
+  }
+}
