@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-25",
+  "collected_at": "2026-12-25T03:39:20.238Z",
+  "target_date": "2026-12-26",
+  "city": "서울",
+  "predictions": {
+    "openweather": {
+      "temp_max": -5.06,
+      "temp_min": -11.42,
+      "temp_day": -7.147499999999999,
+      "temp_night": -9.01,
+      "condition_main": "Clouds",
+      "condition_description": "scattered clouds",
+      "condition_description_ko": "구름 많음",
+      "condition_icon": "03n",
+      "humidity": 40,
+      "wind_speed": 4.755000000000001,
+      "precipitation_probability": 0,
+      "predicted_at": "2026-12-25T03:39:20.350Z"
+    },
+    "weatherapi": {
+      "temp_max": -5.9,
+      "temp_min": -12.2,
+      "temp_day": -9.2,
+      "temp_night": -9.2,
+      "condition_main": "Sunny",
+      "condition_description": "Sunny",
+      "condition_description_ko": "Sunny",
+      "condition_icon": "01d",
+      "humidity": 34,
+      "wind_speed": 5.5,
+      "precipitation_probability": 18,
+      "predicted_at": "2026-12-25T03:39:20.535Z"
+    },
+    "openmeteo": {
+      "temp_max": -7.8,
+      "temp_min": -14.5,
+      "temp_day": -11.15,
+      "temp_night": -14.5,
+      "condition_main": "맑음",
+      "condition_description": "맑음",
+      "condition_description_ko": "맑음",
+      "condition_icon": "01d",
+      "humidity": 0,
+      "wind_speed": 2.972222222222222,
+      "precipitation_probability": 0,
+      "predicted_at": "2026-12-25T03:39:20.614Z"
+    }
+  }
+}
