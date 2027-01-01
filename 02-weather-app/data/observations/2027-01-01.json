@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-01",
+  "collected_at": "2027-01-01T07:30:21.145Z",
+  "city": "서울",
+  "observations": {
+    "openweather": {
+      "temp": -6.24,
+      "feels_like": -12.45,
+      "temp_min": -6.24,
+      "temp_max": -6.24,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "condition_description_ko": "맑음",
+      "condition_icon": "01d",
+      "humidity": 45,
+      "pressure": 1023,
+      "wind_speed": 4.63,
+      "wind_direction": 310,
+      "cloudiness": 0,
+      "visibility": 10000,
+      "uv_index": 0,
+      "observed_at": "2027-01-01T07:30:14.000Z",
+      "location": {
+        "name": "Seoul",
+        "name_ko": "서울",
+        "country": "KR",
+        "lat": 37.5683,
+        "lon": 126.9778
+      }
+    },
+    "weatherapi": {
+      "temp": -6.8,
+      "feels_like": -13.2,
+      "temp_min": -6.8,
+      "temp_max": -6.8,
+      "condition_main": "Partly Cloudy",
+      "condition_description": "Partly Cloudy",
+      "condition_description_ko": "Partly Cloudy",
+      "condition_icon": "02d",
+      "humidity": 41,
+      "pressure": 1023,
+      "wind_speed": 4.694444444444444,
+      "wind_direction": 298,
+      "cloudiness": 38,
+      "visibility": 10000,
+      "uv_index": 0.3,
+      "observed_at": "2027-01-01T07:15:00.000Z",
+      "location": {
+        "name": "서울",
+        "country": "South Korea",
+        "lat": 37.5664,
+        "lon": 126.9997
+      }
+    },
+    "openmeteo": {
+      "temp": -6.2,
+      "feels_like": -11.2,
+      "temp_min": -6.2,
+      "temp_max": -6.2,
+      "condition_main": "맑음",
+      "condition_description": "맑음",
+      "condition_description_ko": "맑음",
+      "condition_icon": "01n",
+      "humidity": 46,
+      "pressure": 1013,
+      "wind_speed": 2.611111111111111,
+      "wind_direction": 0,
+      "cloudiness": 0,
+      "visibility": 10000,
+      "uv_index": 0,
+      "observed_at": "2027-01-01T16:30:00.000Z",
+      "location": {
+        "name": "서울",
+        "country": "KR",
+        "lat": 37.55,
+        "lon": 127
+      }
+    }
+  }
+}
